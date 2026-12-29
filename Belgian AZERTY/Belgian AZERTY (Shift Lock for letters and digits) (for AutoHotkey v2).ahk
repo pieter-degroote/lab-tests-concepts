@@ -577,7 +577,6 @@ sc034::Send "{u+003a}"   ; (:) colon
 >!+sc039::
 <^>!+sc039::Send "{u+00a0}"  ; non-breaking space (NBSP)
 
-
 ; Key :  ISO key
 sc056::Send "{u+003c}"   ; (<) less-than sign
 +sc056::Send "{u+003e}"  ; (>) greater-than sign
