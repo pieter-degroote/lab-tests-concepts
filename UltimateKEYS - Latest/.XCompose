@@ -373,6 +373,8 @@ include "%L"
 <Multi_key> <b> <D> : "Ɖ"  U0189  # capital letter African D
 <Multi_key> <b> <e> : "ĕ"  U0115  # e with breve
 <Multi_key> <b> <E> : "Ĕ"  U0114  # E with breve
+<Multi_key> <b> <f> : "ḝ"  U1E1D  # e with cedilla and breve
+<Multi_key> <b> <F> : "Ḝ"  U1E1C  # E with cedilla and breve
 <Multi_key> <b> <g> : "ğ"  U011F  # g with breve
 <Multi_key> <b> <G> : "Ğ"  U011E  # G with breve
 <Multi_key> <b> <i> : "ĭ"  U012D  # i with breve
@@ -817,6 +819,8 @@ include "%L"
 <Multi_key> <s> <Q> : "Ω"  U2126  # ohm sign (backward compatibility)
 <Multi_key> <s> <r> : "℟"  U211F  # response (liturgy)
 <Multi_key> <s> <R> : "℟"  U211F  # response (liturgy)
+<Multi_key> <s> <t> : "⊥"  U22A5  # up tack
+<Multi_key> <s> <T> : "⊤"  U22A4  # down tack
 <Multi_key> <s> <u> : "℆"  U2106  # cada una (each one)
 <Multi_key> <s> <v> : "℣"  U2123  # versicle (liturgy)
 <Multi_key> <s> <V> : "℣"  U2123  # versicle (liturgy)
@@ -841,8 +845,8 @@ include "%L"
 <Multi_key> <m> <B> : "⊇"  U2287  # superset of or equal to
 <Multi_key> <m> <c> : "∝"  U221D  # proportional to
 <Multi_key> <m> <C> : "ℂ"  U2102  # complex numbers
-<Multi_key> <m> <d> : "∆"  U2206  # increment operator
-<Multi_key> <m> <D> : "∇"  U2207  # nabla/del operator
+<Multi_key> <m> <d> : "∂"  U2202  # partial differential
+<Multi_key> <m> <D> : "∆"  U2206  # increment operator
 <Multi_key> <m> <e> : "∃"  U2203  # there exists
 <Multi_key> <m> <E> : "∄"  U2204  # there does not exist
 <Multi_key> <m> <f> : "ƒ"  U0192  # f with hook
@@ -864,17 +868,16 @@ include "%L"
 <Multi_key> <m> <N> : "ℕ"  U2115  # natural numbers
 <Multi_key> <m> <o> : "∘"  U2218  # ring operator
 <Multi_key> <m> <O> : "∅"  U2205  # empty set
-<Multi_key> <m> <p> : "∂"  U2202  # partial differential
+<Multi_key> <m> <p> : "⟂"  U27C2  # perpendicular
 <Multi_key> <m> <P> : "ℙ"  U2119  # prime numbers
 <Multi_key> <m> <Q> : "ℚ"  U211A  # rational numbers
 <Multi_key> <m> <r> : "∟"  U221F  # right angle
 <Multi_key> <m> <R> : "ℝ"  U211D  # real numbers
 <Multi_key> <m> <s> : "∩"  U2229  # set intersection
 <Multi_key> <m> <S> : "∫"  U222B  # integral symbol
-<Multi_key> <m> <t> : "≡"  U2261  # identical to
-<Multi_key> <m> <T> : "≢"  U2262  # not identical to
 <Multi_key> <m> <u> : "∪"  U222A  # set union
 <Multi_key> <m> <U> : "∖"  U2216  # set minus
+<Multi_key> <m> <v> : "∇"  U2207  # nabla/del operator
 <Multi_key> <m> <w> : "℘"  U2118  # Weierstrass elliptic function
 <Multi_key> <m> <x> : "⋅"  U22C5  # dot operator
 <Multi_key> <m> <X> : "∙"  U2219  # bullet operator
@@ -885,6 +888,8 @@ include "%L"
 <Multi_key> <m> <9> : "∟"  U221F  # right angle
 <Multi_key> <m> <0> : "∡"  U2221  # measured angle
 <Multi_key> <m> <exclam>      : "¬"  U00AC  # not sign
+<Multi_key> <m> <3>           : "≡"  U2261  # identical to
+<Multi_key> <m> <numbersign>  : "≢"  U2262  # not identical to
 <Multi_key> <m> <6>           : "∧"  U2227  # logical and
 <Multi_key> <m> <asciicircum> : "∨"  U2228  # logical or
 <Multi_key> <m> <colon>       : "∴"  U2234  # therefore sign
